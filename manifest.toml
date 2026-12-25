@@ -7,7 +7,7 @@ name = "Penpot"
 description.en = "Design and prototyping platform"
 description.fr = "Plateforme de conception et de prototypage"
 
-version = "2.20.0~ynh2"
+version = "2.20.0~ynh3"
 
 maintainers = ["orhtej2"]
 
@@ -82,10 +82,10 @@ ram.runtime = "500M"
     #autoupdate.asset.arm64 = "OpenJDK.*-jre_aarch64_linux_hotspot_.*\\.tar\\.gz$"
 
     [resources.sources.imagemagick]
-    amd64.url = "https://github.com/orhtej2/imagemagick-binary/releases/download/7.1.2-38/imagemagick-7.1.2-38-linux-amd64.tar.gz"
-    amd64.sha256 = "aeb587b81ee7b0f2eab1030189e145c3b94333a05befe594c90b4895e3508683"
-    arm64.url = "https://github.com/orhtej2/imagemagick-binary/releases/download/7.1.2-38/imagemagick-7.1.2-38-linux-arm64.tar.gz"
-    arm64.sha256 = "19e66b0f1ffa49a83e2c336478a25aca7bd2c54f6f32d2e7ab2126115d1cf5f7"
+    amd64.url = "https://github.com/orhtej2/imagemagick-binary/releases/download/7.1.2-39/imagemagick-7.1.2-39-linux-amd64.tar.gz"
+    amd64.sha256 = "b1404a80528e17fc30a5026089a38d880c773e73181befb68f1edbc9cea7826d"
+    arm64.url = "https://github.com/orhtej2/imagemagick-binary/releases/download/7.1.2-39/imagemagick-7.1.2-39-linux-arm64.tar.gz"
+    arm64.sha256 = "d0d05dee93e19b49d23fe751d86fdd415dcc6e46313bcbb8ef63737ffde7d257"
     autoupdate.strategy = "latest_github_release"
     autoupdate.upstream = "https://github.com/orhtej2/imagemagick-binary"
     autoupdate.asset.amd64 = "imagemagick-\\d+\\.\\d+\\.\\d+-\\d+-linux-amd64\\.tar\\.gz$"
